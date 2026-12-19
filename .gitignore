@@ -4,3 +4,9 @@ __pycache__/
 firmware/.pio/
 faces/*.json
 .DS_Store
+
+# Secrets / TLS material
+.env
+certs/
+*.pem
+*.key
